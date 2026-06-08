@@ -111,7 +111,7 @@ class _HelloHomePageState extends State<HelloHomePage> {
                     vertical: 12,
                   ),
                   child: const Text(
-                    '🎓 姓名：孙晨恩 0133｜小组：08',
+                    '🎓 姓名：Aidan 0133｜小组：第8组',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 18,
